@@ -16,7 +16,7 @@ const email = ref('')
         <div>
           <h2 class="text-2xl sm:text-3xl font-bold text-[#1a3a2a] mb-2">Stay Connected</h2>
           <p class="text-gray-600 mb-6 text-sm sm:text-base">
-            Get updates on new products, offers and more from Halal Gala.
+            Get updates on new products, offers and more from Halal Galla.
           </p>
           <form class="flex flex-col sm:flex-row gap-3" @submit.prevent>
             <input v-model="email" type="email" placeholder="Enter your email"

@@ -29,15 +29,15 @@ const features = [
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div>
           <div class="mb-6 w-32 h-32 sm:w-40 sm:h-40">
-            <img alt="Halal Gala goat illustration" class="w-full h-full object-contain opacity-80"
+            <img alt="Halal Galla goat illustration" class="w-full h-full object-contain opacity-80"
               src="/galla-white.png" />
           </div>
-          <p class="text-green-300 text-xs uppercase tracking-[0.2em] font-medium mb-3">About Halal Gala</p>
+          <p class="text-green-300 text-xs uppercase tracking-[0.2em] font-medium mb-3">About Halal Galla</p>
           <h2 class="text-3xl sm:text-4xl font-bold text-white leading-tight mb-5">
             Respecting the Goat.<br />Honoring the Blessing.
           </h2>
           <p class="text-green-100/80 text-base leading-relaxed mb-8">
-            At Halal Gala, we believe in using every part of the goat with gratitude and purpose. Our products are
+            At Halal Galla, we believe in using every part of the goat with gratitude and purpose. Our products are
             halal, ethically sourced, and handled with the highest standards of hygiene and care.
           </p>
           <a href="#"
